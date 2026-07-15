@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Painel Administrativo | Moda 2026</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/">Moda 2026</a>
+      <div class="nav-links">
+        <a href="/">Loja</a>
+        <a href="/admin.html">Admin</a>
+      </div>
+    </header>
+
+    <main class="admin-page">
+      <section class="checkout-form-card">
+        <h1>Login administrativo</h1>
+        <form id="admin-login-form">
+          <label>E-mail
+            <input type="email" id="adminEmail" required value="admin@moda2026.com" />
+          </label>
+          <label>Senha
+            <input type="password" id="adminPassword" required value="admin123" />
+          </label>
+          <button class="btn btn-primary full" type="submit">Entrar</button>
+        </form>
+        <div id="admin-message" class="checkout-message"></div>
+      </section>
+
+      <section class="checkout-summary-card">
+        <h2>Gerenciamento</h2>
+        <p>Cadastre produtos e acompanhe os pedidos.</p>
+        <div id="admin-panel" class="admin-panel"></div>
+      </section>
+    </main>
+
+    <script src="/admin.js"></script>
+  </body>
+</html>

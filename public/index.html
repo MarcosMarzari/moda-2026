@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moda 2026 | Estilo Premium</title>
+    <meta name="description" content="Loja de moda com roupas, perfumes e acessórios com promoções, combos e pagamentos modernos." />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">Moda 2026</div>
+      <nav class="nav-links">
+        <a href="#promocoes">Promoções</a>
+        <a href="#colecao">Coleção</a>
+        <a href="#checkout">Carrinho</a>
+      </nav>
+      <a class="btn btn-dark" href="/checkout.html">Finalizar pedido</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Moda 2026 • Estilo imersivo</p>
+          <h1>Elegância contemporânea para quem quer presença em cada detalhe.</h1>
+          <p>Uma experiência de compra premium, rápida e elegante, com coleções selecionadas, combos irresistíveis e pagamentos modernos em PIX, débito e crédito.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#colecao">Explorar coleção</a>
+            <a class="btn btn-outline" href="#promocoes">Ver promoções</a>
+          </div>
+          <ul class="highlights">
+            <li>Descontos especiais</li>
+            <li>Entrega veloz</li>
+            <li>Pagamentos modernos</li>
+          </ul>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=80" alt="Moda premium 2026" />
+          <div class="hero-card-content">
+            <p class="eyebrow">Oferta da semana</p>
+            <h3>Combo estilo total</h3>
+            <p>Blazer, perfume e bolsa com 25% OFF.</p>
+            <div class="price-tag">R$ 1.199</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="promocoes" class="carousel-section">
+        <div class="section-title">
+          <p class="eyebrow">Promoções em destaque</p>
+          <h2>Ofertas selecionadas para uma presença impecável.</h2>
+        </div>
+        <div class="carousel" id="carousel">
+          <div class="slide active">
+            <h3>20% OFF em blazer premium</h3>
+            <p>Caimento refinado para eventos, reuniões e ocasiões especiais.</p>
+          </div>
+          <div class="slide">
+            <h3>15% OFF em fragrâncias exclusivas</h3>
+            <p>Perfis ambarados e florais com assinatura sofisticada.</p>
+          </div>
+          <div class="slide">
+            <h3>Até 25% OFF em acessórios</h3>
+            <p>Finalize o visual com peças marcantes e versáteis.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="auth-section">
+        <div class="auth-card">
+          <div class="auth-heading">
+            <p class="eyebrow">Conta do cliente</p>
+            <h2>Cadastre-se e personalize sua experiência.</h2>
+          </div>
+          <div class="auth-toggle">
+            <button class="auth-tab active" data-auth="login">Entrar</button>
+            <button class="auth-tab" data-auth="register">Cadastrar</button>
+          </div>
+          <form id="login-form" class="auth-form active">
+            <input id="loginEmail" type="email" placeholder="E-mail" required />
+            <input id="loginPassword" type="password" placeholder="Senha" required />
+            <button class="btn btn-primary full" type="submit">Entrar</button>
+          </form>
+          <form id="register-form" class="auth-form">
+            <input id="registerName" type="text" placeholder="Seu nome" required />
+            <input id="registerEmail" type="email" placeholder="E-mail" required />
+            <input id="registerPassword" type="password" placeholder="Senha" required />
+            <button class="btn btn-primary full" type="submit">Criar conta</button>
+          </form>
+          <div id="auth-message" class="auth-message"></div>
+          <div id="user-badge" class="user-badge"></div>
+        </div>
+      </section>
+
+      <section id="colecao" class="catalog-section">
+        <div class="section-title">
+          <p class="eyebrow">Coleção atualizada</p>
+          <h2>Peças escolhidas para 2026</h2>
+        </div>
+        <div class="catalog-toolbar">
+          <input id="search-input" type="search" placeholder="Buscar por produto, categoria ou descrição" />
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">Todos</button>
+            <button class="filter-btn" data-category="roupas">Roupas</button>
+            <button class="filter-btn" data-category="perfumes">Perfumes</button>
+            <button class="filter-btn" data-category="acessórios">Acessórios</button>
+            <button class="filter-btn" data-category="combos">Combos</button>
+          </div>
+        </div>
+        <div id="products-grid" class="products-grid"></div>
+      </section>
+
+      <section class="combo-section">
+        <div class="section-title">
+          <p class="eyebrow">Combos irresistíveis</p>
+          <h2>Montagens completas para um estilo marcante.</h2>
+        </div>
+        <div class="combo-grid">
+          <article class="combo-card">
+            <h3>Combo Executivo</h3>
+            <p>Blazer, perfume e bolsa em uma composição premium.</p>
+            <strong>R$ 1.199</strong>
+          </article>
+          <article class="combo-card">
+            <h3>Combo Casual</h3>
+            <p>Roupas, acessórios e fragrância com visual elegante e versátil.</p>
+            <strong>R$ 899</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="brand-section">
+        <div class="brand-card">
+          <p class="eyebrow">Sobre a marca</p>
+          <h2>Moda com elegância, personalidade e excelência.</h2>
+          <p>Somos uma marca jovem que une tendências de 2026, curadoria premium e uma experiência de compra sofisticada para clientes que buscam presença, refinamento e confiança.</p>
+        </div>
+      </section>
+
+      <section class="trust-section">
+        <div class="trust-card">
+          <div class="trust-item">
+            <strong>Entrega rápida</strong>
+            <span>Rastreamento em tempo real</span>
+          </div>
+          <div class="trust-item">
+            <strong>Pagamento seguro</strong>
+            <span>PIX, débito e crédito</span>
+          </div>
+          <div class="trust-item">
+            <strong>Atendimento premium</strong>
+            <span>Suporte humanizado e ágil</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials-section">
+        <div class="section-title">
+          <p class="eyebrow">Depoimentos</p>
+          <h2>Clientes que amam a experiência.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p>“A experiência toda é impecável, do catálogo ao pagamento. Sinto que estou comprando em uma marca de alto padrão.”</p>
+            <strong>Carla M.</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>“Produtos lindos, entrega rápida e o visual do site é muito elegante. Com certeza recomendo.”</p>
+            <strong>Rafael T.</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="newsletter-section">
+        <div class="newsletter-card">
+          <h2>Receba novidades exclusivas.</h2>
+          <p>Cadastre seu e-mail e ganhe acesso antecipado a coleções, lançamentos e ofertas especiais.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Seu melhor e-mail" />
+            <button class="btn btn-primary" type="submit">Inscrever-se</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-panel" id="checkout">
+      <div class="cart-header">
+        <h3>Carrinho</h3>
+        <span id="cart-count">0 itens</span>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-summary">
+        <div class="summary-row"><span>Subtotal</span><strong id="subtotal">R$ 0,00</strong></div>
+        <div class="summary-row"><span>Desconto</span><strong id="discount">R$ 0,00</strong></div>
+        <div class="summary-row total"><span>Total</span><strong id="total">R$ 0,00</strong></div>
+      </div>
+      <a class="btn btn-primary full" href="/checkout.html">Ir para pagamento</a>
+    </aside>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <h3>Moda 2026</h3>
+          <p>Moda premium com presença, elegância e entrega impecável.</p>
+        </div>
+        <div>
+          <h4>Atendimento</h4>
+          <p>contato@moda2026.com</p>
+          <p>(11) 99999-9999</p>
+        </div>
+        <div>
+          <h4>Segurança</h4>
+          <p>Pagamento 100% seguro</p>
+          <p>Envio rápido e rastreado</p>
+        </div>
+        <div>
+          <h4>Redes</h4>
+          <p>Instagram</p>
+          <p>Facebook</p>
+          <p>LinkedIn</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

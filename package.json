@@ -1,0 +1,9 @@
+{
+  "name": "moda-2026-store",
+  "version": "1.0.0",
+  "description": "Loja de moda e lifestyle com carrinho e checkout responsivo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
