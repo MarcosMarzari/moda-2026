@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | Moda 2026</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/">Moda 2026</a>
+      <a class="btn btn-dark" href="/">Voltar à loja</a>
+    </header>
+
+    <main class="checkout-page">
+      <section class="checkout-form-card">
+        <h1>Finalizar compra</h1>
+        <p>Escolha um método de pagamento e complete seu pedido.</p>
+
+        <form id="checkout-form">
+          <label>
+            Nome
+            <input type="text" id="customerName" required placeholder="Seu nome" />
+          </label>
+          <label>
+            E-mail
+            <input type="email" id="customerEmail" required placeholder="seu@email.com" />
+          </label>
+          <label>
+            Endereço
+            <input type="text" id="customerAddress" required placeholder="Rua, número, bairro" />
+          </label>
+          <label>
+            Cupom
+            <input type="text" id="couponCode" placeholder="Ex.: MODA2026" />
+          </label>
+
+          <div class="payment-options">
+            <button type="button" class="payment-option active" data-method="pix">PIX</button>
+            <button type="button" class="payment-option" data-method="debito">Débito</button>
+            <button type="button" class="payment-option" data-method="credito">Crédito</button>
+          </div>
+
+          <div id="payment-info" class="payment-info">
+            <h3>Pagamento via PIX</h3>
+            <p>Escaneie o QR Code ou copie o código para concluir em segundos.</p>
+          </div>
+
+          <button class="btn btn-primary full" type="submit">Confirmar pedido</button>
+        </form>
+        <div id="checkout-message" class="checkout-message"></div>
+      </section>
+
+      <aside class="checkout-summary-card">
+        <h2>Resumo</h2>
+        <div id="checkout-items" class="checkout-items"></div>
+        <div class="cart-summary">
+          <div class="summary-row"><span>Subtotal</span><strong id="checkout-subtotal">R$ 0,00</strong></div>
+          <div class="summary-row"><span>Desconto</span><strong id="checkout-discount">R$ 0,00</strong></div>
+          <div class="summary-row"><span>Frete</span><strong id="checkout-shipping">R$ 0,00</strong></div>
+          <div class="summary-row total"><span>Total</span><strong id="checkout-total">R$ 0,00</strong></div>
+        </div>
+      </aside>
+    </main>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
